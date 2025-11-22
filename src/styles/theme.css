@@ -1,0 +1,45 @@
+/* 1. Define all colors as variables.
+  :root is the default (Light Mode)
+*/
+:root {
+  --font-sans: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  
+  --bg-primary: #FFFFFF;        /* Page background */
+  --bg-secondary: #F3F4F6;      /* Sidebar / secondary background */
+  --bg-tertiary: #FFFFFF;       /* Card / chat bubble background */
+  --text-primary: #111827;      /* Main text */
+  --text-secondary: #6B7280;    /* Muted text */
+  --border-color: #E5E7EB;
+  
+  --brand-primary: #4F46E5;
+  --brand-primary-text: #FFFFFF;
+
+  --error-bg: #FFFBEB;
+  --error-text: #B45309;
+  --error-border: #FDE68A;
+}
+
+/* 2. Define Dark Mode overrides
+*/
+[data-theme="dark"] {
+  --bg-primary: #111827;
+  --bg-secondary: #1F2937;
+  --bg-tertiary: #374151;
+  --text-primary: #F9FAFB;
+  --text-secondary: #9CA3AF;
+  --border-color: #374151;
+
+  --error-bg: #374151;
+  --error-text: #FDE68A;
+  --error-border: #B45309;
+}
+
+/* 3. Apply to your main CSS (e.g., index.css)
+  (You'll need to refactor your existing styles to use these)
+*/
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background-color 0.2s, color 0.2s;
+}
